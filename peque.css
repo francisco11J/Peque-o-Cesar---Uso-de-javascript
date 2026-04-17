@@ -1,0 +1,44 @@
+body {
+/* Agregar Imágen fija al fondo */
+    background-repeat: no-repeat;
+    background-size: cover;
+    background: url("https://juegosjuguetesycoleccionables.com/wp-content/uploads/2020/07/little-ceasars.jpg");
+}
+
+/* div que posiciona el formulario */
+.div-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+/* Modifica el formulario */
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 400px;
+    padding: 20px;
+    background: #FFFFFF;
+    border-radius: 10px;
+    align-items: center;
+    box-shadow:
+    rgba(0, 0, 0, 0.16) 0px 1px 4px,
+    rgba(51, 51, 51, 1) 0px 0px 0px 3px;
+}
+
+.caja2 {
+    position: relative;
+    display: flex;
+    left: 740px;
+    bottom: -20px;
+    border-radius: 10px;
+    padding: 20px;
+    flex-direction: column;
+    align-items: center;
+    background: #FFFFFF;
+    width: 20%;
+    box-shadow:
+    rgba(0, 0, 0, 0.16) 0px 1px 4px,
+    rgba(51, 51, 51, 1) 0px 0px 0px 3px;
+}
